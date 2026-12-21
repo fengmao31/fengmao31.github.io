@@ -25,7 +25,7 @@ summary: A state transition model for educational robots that improves multi-rou
 tags:
 - Chatbot
 
-featured: true
+featured: false
 
 links:
 url_video: 'https://www.youtube.com/watch?v=ky4M_Orx0NI'
@@ -51,7 +51,7 @@ projects:
 #   Simply enter your slide deck's filename without extension.
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
-slides: example
+slides: ""
 ---
 
 {{< youtube ky4M_Orx0NI >}}
